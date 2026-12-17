@@ -1255,7 +1255,8 @@
                     "rakibwdev": {
                         "Name": "Md. Rakibul Islam",
                         "Messages": [
-                            "served to Md. Rakibul Islam (@rakibwdev) on 2026-12-17"
+                            "served to Md. Rakibul Islam (@rakibwdev) on 2026-12-17",
+                            "served to rakib (@rakibwdev) on 2026-12-17"
                         ]
                     }
                 }
@@ -1616,15 +1617,21 @@
             "Last served": "2026-11-23"
         },
         "rakibwdev": {
-            "Times": 1,
+            "Times": 2,
             "Requests": [
-                "503"
+                "503",
+                "505"
             ],
             "History": [
                 {
                     "Date": "2026-12-17",
                     "Issue": "503",
                     "Name": "Md. Rakibul Islam"
+                },
+                {
+                    "Date": "2026-12-17",
+                    "Issue": "505",
+                    "Name": "rakib"
                 }
             ],
             "Last served": "2026-12-17"
