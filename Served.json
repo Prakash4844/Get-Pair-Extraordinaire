@@ -1275,6 +1275,7 @@
                     "wavycastic": {
                         "Name": "Tuan Anh Pham",
                         "Messages": [
+                            "served to Tuan Anh Pham (@wavycastic) on 2026-12-25",
                             "served to Tuan Anh Pham (@wavycastic) on 2026-12-25"
                         ]
                     }
@@ -1676,14 +1677,20 @@
             "Last served": "2026-12-24"
         },
         "wavycastic": {
-            "Times": 1,
+            "Times": 2,
             "Requests": [
-                "512"
+                "512",
+                "507"
             ],
             "History": [
                 {
                     "Date": "2026-12-25",
                     "Issue": "512",
+                    "Name": "Tuan Anh Pham"
+                },
+                {
+                    "Date": "2026-12-25",
+                    "Issue": "507",
                     "Name": "Tuan Anh Pham"
                 }
             ],
