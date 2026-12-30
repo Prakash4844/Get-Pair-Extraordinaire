@@ -1303,6 +1303,12 @@
                         "Messages": [
                             "served to 1numak1 (@1numak1) on 2026-12-30"
                         ]
+                    },
+                    "ishaan-kumar0": {
+                        "Name": "Ishaan Kumar",
+                        "Messages": [
+                            "served to Ishaan Kumar (@ishaan-kumar0) on 2026-12-30"
+                        ]
                     }
                 }
             }
@@ -1769,6 +1775,20 @@
                     "Date": "2026-12-30",
                     "Issue": "519",
                     "Name": "1numak1"
+                }
+            ],
+            "Last served": "2026-12-30"
+        },
+        "ishaan-kumar0": {
+            "Times": 1,
+            "Requests": [
+                "527"
+            ],
+            "History": [
+                {
+                    "Date": "2026-12-30",
+                    "Issue": "527",
+                    "Name": "Ishaan Kumar"
                 }
             ],
             "Last served": "2026-12-30"
