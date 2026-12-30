@@ -1291,6 +1291,12 @@
                             "served to Tuan Anh Pham (@wavycastic) on 2026-12-30",
                             "served to Tuan Anh Pham (@wavycastic) on 2026-12-30"
                         ]
+                    },
+                    "gbgabiola": {
+                        "Name": "Genesis Gabiola",
+                        "Messages": [
+                            "served to Genesis Gabiola (@gbgabiola) on 2026-12-30"
+                        ]
                     }
                 }
             }
@@ -1729,6 +1735,20 @@
                     "Date": "2026-12-30",
                     "Issue": "515",
                     "Name": "Tuan Anh Pham"
+                }
+            ],
+            "Last served": "2026-12-30"
+        },
+        "gbgabiola": {
+            "Times": 1,
+            "Requests": [
+                "524"
+            ],
+            "History": [
+                {
+                    "Date": "2026-12-30",
+                    "Issue": "524",
+                    "Name": "Genesis Gabiola"
                 }
             ],
             "Last served": "2026-12-30"
