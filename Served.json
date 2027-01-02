@@ -1794,14 +1794,20 @@
             "Last served": "2026-12-30"
         },
         "rizkimauln": {
-            "Times": 1,
+            "Times": 2,
             "Requests": [
-                "529"
+                "529",
+                "531"
             ],
             "History": [
                 {
                     "Date": "2027-01-02",
                     "Issue": "529",
+                    "Name": "Rizki Maulana"
+                },
+                {
+                    "Date": "2027-01-02",
+                    "Issue": "531",
                     "Name": "Rizki Maulana"
                 }
             ],
@@ -1815,6 +1821,7 @@
                     "rizkimauln": {
                         "Name": "Rizki Maulana",
                         "Messages": [
+                            "served to Rizki Maulana (@rizkimauln) on 2027-01-02",
                             "served to Rizki Maulana (@rizkimauln) on 2027-01-02"
                         ]
                     }
