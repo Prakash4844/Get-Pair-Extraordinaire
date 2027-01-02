@@ -1792,6 +1792,34 @@
                 }
             ],
             "Last served": "2026-12-30"
+        },
+        "rizkimauln": {
+            "Times": 1,
+            "Requests": [
+                "529"
+            ],
+            "History": [
+                {
+                    "Date": "2027-01-02",
+                    "Issue": "529",
+                    "Name": "Rizki Maulana"
+                }
+            ],
+            "Last served": "2027-01-02"
+        }
+    },
+    "Year 2027": {
+        "January": {
+            "Week 00": {
+                "2027-01-02": {
+                    "rizkimauln": {
+                        "Name": "Rizki Maulana",
+                        "Messages": [
+                            "served to Rizki Maulana (@rizkimauln) on 2027-01-02"
+                        ]
+                    }
+                }
+            }
         }
     }
 }
